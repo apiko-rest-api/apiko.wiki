@@ -1,4 +1,4 @@
-# Apiko Server-side Sev Wiki
+# Apiko Server-side Dev Wiki
 
 (if you don't want to contribute to Apiko, you shouldn't need to wander around here)
 
